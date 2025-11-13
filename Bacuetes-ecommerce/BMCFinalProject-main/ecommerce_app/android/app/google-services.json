@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "944527536023",
+    "project_id": "my-ecommerce-app-bacuetes123",
+    "storage_bucket": "my-ecommerce-app-bacuetes123.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:944527536023:android:fa649b7bd267a268dc9ed2",
+        "android_client_info": {
+          "package_name": "com.example.ecommerce_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDxZme0_BtISK6lujed0udZhCIj8m6crEk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
